@@ -1,6 +1,9 @@
 
 # PDF-CBZ Converter
 A lightweight, shell-and-python-based automation tool to batch convert **PDF files to CBZ (Comic Book Archive)** and vice versa. It works seamlessly across standard **Linux** environments and **Android (via Termux)**, automatically handling missing dependencies on its first run.
+
+## Native android app is now available at
+`https://github.com/iBAnimationStudio/PDF_CBZ_Android/`
 ## Features
  * **Dual Conversion Mode:** Easily switch between PDF ➔ CBZ and CBZ ➔ PDF.
  * **Batch Processing:** Scans and converts all matching files in your chosen directory automatically.
